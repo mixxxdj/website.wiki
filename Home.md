@@ -22,10 +22,10 @@ Welcome to the [Mixxx website](https://mixxx.org/) wiki! Here are some Mixxx rel
 * [How To Use Auto Dj In Mixxx 2.2.3](https://www.youtube.com/watch?v=oWHPkTHz0fQ) - Trinity Cast Media
 
 ### Streaming
-* [HOW to STREAM music with MIXXX in Secondlife, DJ/SINGER Tutorial](https://www.youtube.com/watch?v=zRqkE_-dVuo)
-* [How to Stream in Second Life using Mixxx](https://www.youtube.com/watch?v=if9uZN5bpzo)
-* [Listen2MyRadio MIXXX Streaming Software Tutorial](https://www.youtube.com/watch?v=svpF49LAsd8)
-* [Citrus3.com Mixxx Live Broadcasting Tutorial](https://www.youtube.com/watch?v=at_1GxiR6YE)
+* [MIXXX Streaming Software Tutorial](https://www.youtube.com/watch?v=svpF49LAsd8) -  Listen2MyRadio
+* [Mixxx Live Broadcasting Tutorial](https://www.youtube.com/watch?v=at_1GxiR6YE) -  Citrus3
+* [HOW to STREAM music with MIXXX in Secondlife, DJ/SINGER Tutorial](https://www.youtube.com/watch?v=zRqkE_-dVuo) - GO STREAM
+* [How to Stream in Second Life using Mixxx](https://www.youtube.com/watch?v=if9uZN5bpzo) - BURN2 Regional
 
 ## Mixxx DJ Sets
 * [Mixxx mini demo](https://www.youtube.com/watch?v=DjHvW4OsQ2Y) - Chili The Kid
