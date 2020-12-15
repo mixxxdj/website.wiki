@@ -1,10 +1,8 @@
 Welcome to the website wiki! Here are some Mixxx related links:
 
 # Videos
-## Introductions and Overviews
+## Overviews and Guides
 * [Mixxx is an incredible FOSS DJ-ing program](https://www.youtube.com/watch?v=rt5Ed5GZ1U8) - unfa
-
-## Guides and Tutorials
 * [Mixxx Tutorial 01 - Introduction](https://www.youtube.com/watch?v=yG-sWthPCJQ) - OsZ - Tobias Oszlanyi
 * [Mixxx Tutorial 02 - Basic setup](https://www.youtube.com/watch?v=3UO3d6Rf9o4) - OsZ - Tobias Oszlanyi
 * [Mixxx Tutorial 03 - Hardware Setup - YouTube](https://www.youtube.com/watch?v=WmOgOfSN5X0) - OsZ - Tobias Oszlanyi
@@ -17,7 +15,6 @@ Welcome to the website wiki! Here are some Mixxx related links:
 * [Software Libre para Dj - Introducción a Mixxx - Cursos Libres para DJ](https://www.youtube.com/watch?v=VeB0gYSTxew)
 * [Mixxx DJ Software Opensource Linux Windows #mixxxdj #Free #DJSoftware #Grátis](https://www.youtube.com/watch?v=o15UbsU6hEw)
 * [Mixxx skróty klawiszowe i obsługa - YouTube](https://www.youtube.com/watch?v=qHb_1VR1Qd8) - Sebastian Puchta
-
 
 ### Playlists & Auto DJ
 * [Tutorial how to create a playlist with MIXXX Software](https://www.youtube.com/watch?v=xtdMj1vnmF0) - Trinity Cast Media
@@ -34,4 +31,4 @@ Welcome to the website wiki! Here are some Mixxx related links:
 * [Mixxx mini demo](https://www.youtube.com/watch?v=DjHvW4OsQ2Y) - Chili The Kid
 
 ## Advanced
-[DJ on the Fly! (Raspberri Pi, Mixxx, Screen, Controller)](https://www.youtube.com/watch?v=UZam2aeX3Nc) - danosdotnl
+* [DJ on the Fly! (Raspberri Pi, Mixxx, Screen, Controller)](https://www.youtube.com/watch?v=UZam2aeX3Nc) - danosdotnl
