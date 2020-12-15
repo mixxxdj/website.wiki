@@ -7,18 +7,18 @@ Welcome to the website wiki! Here are some Mixxx related links:
 * [Mixxx Tutorial 02 - Basic setup](https://www.youtube.com/watch?v=3UO3d6Rf9o4) - OsZ - Tobias Oszlanyi
 * [Mixxx Tutorial 03 - Hardware Setup - YouTube](https://www.youtube.com/watch?v=WmOgOfSN5X0) - OsZ - Tobias Oszlanyi
 * [Mixxx Tutorial 04 - extended audio processing using Jack Server](https://www.youtube.com/watch?v=-_yPXR5mTgY) - OsZ - Tobias Oszlanyi
-* [Mixxx Tutorial - Beginner's Guide - YouTube](https://www.youtube.com/watch?v=LykvuXuq0iA)
-* [Beat Matching using Mixxx](https://www.youtube.com/watch?v=4wpnsX-HRRs)
-* [How To Download And Install Mixxx DJ 2.2.23 (2020)](https://www.youtube.com/watch?v=ujylO_xPzoA)
+* [Mixxx Tutorial - Beginner's Guide - YouTube](https://www.youtube.com/watch?v=LykvuXuq0iA) - Curve Radio
+* [Beat Matching using Mixxx](https://www.youtube.com/watch?v=4wpnsX-HRRs) - James Crompton, Surrey Arts
+* [How To Download And Install Mixxx DJ 2.2.23 (2020)](https://www.youtube.com/watch?v=ujylO_xPzoA) -  Trinity Cast Media
 * [Mixxx Tutorial | Beginner's Guide - Intro to Radio DJing at home](https://www.youtube.com/watch?v=_arzbojrq8g) - Friendly Jerk
-* [Dj Mixxx | Una excelente alternativa a Virtual DJ en Ubuntu 20.04](https://www.youtube.com/watch?v=3scv-NsqJz4)
-* [Software Libre para Dj - Introducción a Mixxx - Cursos Libres para DJ](https://www.youtube.com/watch?v=VeB0gYSTxew)
-* [Mixxx DJ Software Opensource Linux Windows #mixxxdj #Free #DJSoftware #Grátis](https://www.youtube.com/watch?v=o15UbsU6hEw)
+* [Dj Mixxx | Una excelente alternativa a Virtual DJ en Ubuntu 20.04](https://www.youtube.com/watch?v=3scv-NsqJz4) - Nestor Alfonso Portela Rincon
+* [Software Libre para Dj - Introducción a Mixxx - Cursos Libres para DJ](https://www.youtube.com/watch?v=VeB0gYSTxew) - DjLuisFerr
+* [Mixxx DJ Software Opensource Linux Windows #mixxxdj #Free #DJSoftware #Grátis](https://www.youtube.com/watch?v=o15UbsU6hEw) -  Fukuman DJ
 * [Mixxx skróty klawiszowe i obsługa - YouTube](https://www.youtube.com/watch?v=qHb_1VR1Qd8) - Sebastian Puchta
 
 ### Playlists & Auto DJ
 * [Tutorial how to create a playlist with MIXXX Software](https://www.youtube.com/watch?v=xtdMj1vnmF0) - Trinity Cast Media
-* [Basic playlists in mixxx](https://www.youtube.com/watch?v=LP44F1Tu9gM)
+* [Basic playlists in mixxx](https://www.youtube.com/watch?v=LP44F1Tu9gM) - Buildert 825
 * [How To Use Auto Dj In Mixxx 2.2.3](https://www.youtube.com/watch?v=oWHPkTHz0fQ) - Trinity Cast Media
 
 ### Streaming
