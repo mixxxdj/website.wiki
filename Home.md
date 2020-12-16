@@ -32,3 +32,18 @@ Welcome to the [Mixxx website](https://mixxx.org/) wiki! Here are some Mixxx rel
 
 ## Advanced
 * [DJ on the Fly! (Raspberri Pi, Mixxx, Screen, Controller)](https://www.youtube.com/watch?v=UZam2aeX3Nc) - danosdotnl
+
+# Possible Inspirations
+
+* [rekordbox dj - Introduction](https://www.youtube.com/watch?v=-Qhkb-_ZcLU&list=PLk1VCXHnvPLADLoQyHxS4Cr1vaG85vR0J&index=8) - Pioneer, short intro
+* [Pioneer Rekordbox DJ Software Talkthrough](https://www.youtube.com/watch?v=3QkHJpjvtqU) - Digital DJ Tips
+* [Getting Started With Rekordbox DJ - A Beginners Guide](https://www.youtube.com/watch?v=72HTrLLAFP4) - Crossfader
+* [How to use Rekordbox - Rekordbox Walkthrough](https://www.youtube.com/watch?v=1AX7j9iSVZ0)
+* [Rekordbox 101 - Getting Started Tutorial](https://www.youtube.com/watch?v=yuAxZPvEGII)
+* [Serato Play Tutorials](https://www.youtube.com/playlist?list=PL0OwIw0MGXQMLFnakOmCas5kkCJDnmuMh) - Serato
+* [Getting Started With Rekordbox DJ - A Beginners Guide](https://www.youtube.com/watch?v=72HTrLLAFP4) - Crossfader
+* [Getting started with TRAKTOR PRO 3 | Native Instruments](https://www.youtube.com/watch?v=Z2MqDdhjRfs)
+
+# Things to cover
+* Supported controllers
+*etc
