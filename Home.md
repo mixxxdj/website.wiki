@@ -47,3 +47,9 @@ Welcome to the [Mixxx website](https://mixxx.org/) wiki! Here are some Mixxx rel
 # Things to cover
 * Supported controllers
 *etc
+
+# DJ sets
+* https://www.youtube.com/playlist?list=PLi4842O5fEfLjDiqs_bKGkOjGgHa85k_8jank
+
+# Mixxx hardware
+* [custom cdj project - YouTube](https://www.youtube.com/watch?v=iwT1U_JUzzs)
