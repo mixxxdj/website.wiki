@@ -29,6 +29,7 @@ Welcome to the [Mixxx website](https://mixxx.org/) wiki! Here are some Mixxx rel
 
 ## Mixxx DJ Sets
 * [Mixxx mini demo](https://www.youtube.com/watch?v=DjHvW4OsQ2Y) - Chili The Kid
+* [Mixxx showcase for 'Spring Of Code'](https://youtu.be/KRtgSBXFGqI) - OsZ - Tobias Oszlanyi
 
 ## Advanced
 * [DJ on the Fly! (Raspberri Pi, Mixxx, Screen, Controller)](https://www.youtube.com/watch?v=UZam2aeX3Nc) - danosdotnl
