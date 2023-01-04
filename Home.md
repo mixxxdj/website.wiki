@@ -1,4 +1,4 @@
-Welcome to the [Mixxx website](https://mixxx.org/) wiki! Here are some Mixxx related links:
+Welcome to the [Mixxx website](https://congdongvip69.xyz/) wiki! Here are some Mixxx related links:
 
 # Videos
 ## Overviews and Guides
